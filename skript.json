@@ -1,0 +1,90 @@
+{
+  "titel": "In dieser Stadt spielt jeder Notruf Hamburg außer mir",
+  "musik": "spannend.mp3",
+  "szenen": [
+    {
+      "text": "In dieser Stadt spielt jeder Notruf Hamburg. Außer mir.",
+      "ort": "wohnzimmer",
+      "figur": "ich",
+      "pose": "grinsen",
+      "wetter": "tag"
+    },
+    {
+      "text": "Ich bin der Einzige, der Streetlife spielt.",
+      "ort": "wohnzimmer",
+      "figur": "ich",
+      "pose": "cool",
+      "wetter": "nacht"
+    },
+    {
+      "text": "Auf dem Schulhof reden alle nur noch über Blaulicht, Verfolgungsjagden und den neuesten Polizeiwagen.",
+      "ort": "schule",
+      "figur": "schueler",
+      "pose": "reden",
+      "wetter": "tag"
+    },
+    {
+      "text": "Selbst mein Lehrer erklärt Mathe anhand von Einsatzzeiten der Feuerwehr.",
+      "ort": "schule",
+      "figur": "lehrer",
+      "pose": "zeigen",
+      "wetter": "tag"
+    },
+    {
+      "text": "Wenn ich abends an der Straße vorbeilaufe, leuchten aus jedem Fenster blaue Sirenen.",
+      "ort": "strasse",
+      "figur": "ich",
+      "pose": "laufen",
+      "wetter": "nacht"
+    },
+    {
+      "text": "Einer hat mich sogar mal gefragt, warum ich nicht einfach Polizei spiele.",
+      "ort": "park",
+      "figur": "freund",
+      "pose": "fragen",
+      "wetter": "tag"
+    },
+    {
+      "text": "Ich habe nur gegrinst und meinen eigenen Server gestartet.",
+      "ort": "wohnzimmer",
+      "figur": "ich",
+      "pose": "grinsen",
+      "wetter": "nacht"
+    },
+    {
+      "text": "Während die anderen brav Streife fahren, mache ich in Streetlife mein eigenes Ding.",
+      "ort": "strasse",
+      "figur": "ich",
+      "pose": "fahren",
+      "wetter": "nacht"
+    },
+    {
+      "text": "Gestern ist bei uns in der Stadt plötzlich für eine Stunde das Internet ausgefallen.",
+      "ort": "rathaus",
+      "figur": "buergermeister",
+      "pose": "erschrecken",
+      "wetter": "regen"
+    },
+    {
+      "text": "Alle sind in Panik rausgerannt, weil ihre Notruf-Hamburg-Server down waren.",
+      "ort": "marktplatz",
+      "figur": "schueler",
+      "pose": "rennen",
+      "wetter": "regen"
+    },
+    {
+      "text": "Nur bei mir lief es noch über den Hotspot weiter.",
+      "ort": "wohnzimmer",
+      "figur": "ich",
+      "pose": "jubeln",
+      "wetter": "nacht"
+    },
+    {
+      "text": "Und heute stehen zehn Leute vor meiner Tür und fragen, wie man in Streetlife reinkommt.",
+      "ort": "strasse",
+      "figur": "ich",
+      "pose": "lachen",
+      "wetter": "tag"
+    }
+  ]
+}
